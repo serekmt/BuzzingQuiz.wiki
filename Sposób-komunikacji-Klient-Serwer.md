@@ -15,3 +15,4 @@ Najpopularniejsze z nich to:
 
 [Opis](http://stackoverflow.com/questions/11077857/what-are-long-polling-websockets-server-sent-events-sse-and-comet)
 
+<p>Najkorzystniejszą technologią do realizacji projektu jest Web Socket</p>
