@@ -9,3 +9,4 @@
 Projekt graficznego interfacu użytkownika <br/>
 Interakcje między procesami <br/>
 Sposób komunikacji Klient-Serwer <br/>
+Chyba tak <br/>
