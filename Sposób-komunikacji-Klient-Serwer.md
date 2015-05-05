@@ -8,7 +8,7 @@ Najpopularniejsze z nich to:
 <li>AJAX Long-Polling</li>
 <li>HTML5 Server Sent Events</li>
 <li>Web Socket</li>
-<ul>
-
+</ul>
+</br>
 <p>Szczegółowy opis działania:</p>
 [Opis](http://stackoverflow.com/questions/11077857/what-are-long-polling-websockets-server-sent-events-sse-and-comet) </br>
