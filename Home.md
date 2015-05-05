@@ -5,3 +5,4 @@
 [Informacje wstępne](https://github.com/serekmt/BuzzingQuiz/wiki/Informacje-wst%C4%99pne)
 
 [Cele Projektowe](https://github.com/serekmt/BuzzingQuiz/wiki/Cele-Projektowe)
+[Opis Projektu](https://github.com/serekmt/BuzzingQuiz/wiki/Opis-Projektu)
