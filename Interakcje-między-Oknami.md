@@ -1,1 +1,1 @@
-![Interakcje](http://postimg.org/image/61i0qruh1/)
+![Interakcje](http://postimg.org/image/61i0qruh1/full/)
