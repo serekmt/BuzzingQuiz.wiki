@@ -6,7 +6,6 @@
 <p>W projekcie należy rozważyć takie elementy jak:</p>
 
 [Projekt graficznego interfacu użytkownika](https://github.com/serekmt/BuzzingQuiz/wiki/Projekt-graficznego-interfacu-u%C5%BCytkownika) <br/>
-Projekt graficznego interfacu użytkownika <br/>
 Interakcje między procesami <br/>
 Sposób komunikacji Klient-Serwer <br/>
 Chyba tak <br/>
