@@ -5,6 +5,8 @@
 <p>Tworzona aplikacja jest jedynie kontrolerem do rzeczywistej gry. Jej zadaniem jest symulowanie popularnych "Padów do gry". Cały projekt ma za zadanie sprawiać wrażenie jakby użytkownicy grali na jednej z popularnych konsol do gry. Sam telefon z systemem operacyjnym Android jest jedynie dodatkiem do całość. Czymś w rodzaju specjalistycznego kontrolera do gry.</p>
 <p>W projekcie należy rozważyć takie elementy jak:</p>
 
+
+[Wymagania i Ograniczenia](https://github.com/serekmt/BuzzingQuiz/wiki/Wymagania-i-ograniczenia)
 [Projekt graficznego interfacu użytkownika](https://github.com/serekmt/BuzzingQuiz/wiki/Projekt-graficznego-interfacu-u%C5%BCytkownika) <br/>
 Interakcje między procesami <br/>
 [Sposób komunikacji Klient-Serwer](https://github.com/serekmt/BuzzingQuiz/wiki/Spos%C3%B3b-komunikacji-Klient-Serwer) <br/>
