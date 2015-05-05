@@ -7,5 +7,4 @@
 
 [Projekt graficznego interfacu użytkownika](https://github.com/serekmt/BuzzingQuiz/wiki/Projekt-graficznego-interfacu-u%C5%BCytkownika) <br/>
 Interakcje między procesami <br/>
-
 [Sposób komunikacji Klient-Serwer](https://github.com/serekmt/BuzzingQuiz/wiki/Spos%C3%B3b-komunikacji-Klient-Serwer) <br/>
