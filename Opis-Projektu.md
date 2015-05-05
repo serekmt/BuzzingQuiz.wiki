@@ -9,5 +9,5 @@
 [Wymagania i Ograniczenia](https://github.com/serekmt/BuzzingQuiz/wiki/Wymagania-i-ograniczenia) <br/>
 [Projekt graficznego interfacu użytkownika](https://github.com/serekmt/BuzzingQuiz/wiki/Projekt-graficznego-interfacu-u%C5%BCytkownika) <br/>
 [Use Case Diagram](https://github.com/serekmt/BuzzingQuiz/wiki/UseCase-Diagram) <br/>
-Interakcje między procesami <br/>
+[Interakcje między procesami](https://github.com/serekmt/BuzzingQuiz/wiki/Interakcje-mi%C4%99dzy-Oknami) <br/>
 [Sposób komunikacji Klient-Serwer](https://github.com/serekmt/BuzzingQuiz/wiki/Spos%C3%B3b-komunikacji-Klient-Serwer) <br/>
