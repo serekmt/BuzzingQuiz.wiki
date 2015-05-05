@@ -1,3 +1,2 @@
 
-
-<img src="http://s10.postimg.org/6r0t34v0n/IMG_20150505_220203.jpg">
+<img src="http://s28.postimg.org/6z7gu1olp/Ekrany_Przejscia.png" alt="Ekrany Przejscia" width="554px" height="646px">
