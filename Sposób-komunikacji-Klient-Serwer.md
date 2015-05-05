@@ -9,5 +9,6 @@ Najpopularniejsze z nich to:
 <li>HTML5 Server Sent Events</li>
 <li>Web Socket</li>
 <ul>
+
 <p>Szczegółowy opis działania:</p>
 [Opis](http://stackoverflow.com/questions/11077857/what-are-long-polling-websockets-server-sent-events-sse-and-comet) </br>
