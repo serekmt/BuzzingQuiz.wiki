@@ -10,6 +10,8 @@ Najpopularniejsze z nich to:
 <li>Web Socket</li>
 </ul>
 </br>
-<p>Szczegółowy opis działania:
+<p>Szczegółowy opis działania: 
+
 [Opis](http://stackoverflow.com/questions/11077857/what-are-long-polling-websockets-server-sent-events-sse-and-comet)
+
 </p>
