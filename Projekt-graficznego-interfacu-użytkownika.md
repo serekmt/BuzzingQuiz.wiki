@@ -1,6 +1,6 @@
-<h3>Projekt graficznego interfacu użytkownika</h3>
+<h3>Projekt graficznego interface-u użytkownika</h3>
 
-<p>Zadaniem graficznego interfejsu użytkownika jest sprawianie wrażenia korzystania z speclakistycznego kontrolera do konsoli.</p>
+<p>Zadaniem graficznego interfejsu użytkownika jest sprawianie wrażenia korzystania z specjalistycznego kontrolera do konsoli.</p>
 <p>Projekt przewiduje następujące ekrany.</p>
 
 <ul>
