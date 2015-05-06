@@ -11,7 +11,7 @@
 <li>Okno wyboru poprawnej odpowiedzi</li>
 </ul>
 <h3>Ekran komputera</h3>
-![]http://imageshack.com/a/img537/4697/3cgCb1.jpg
+![](http://imageshack.com/a/img537/4697/3cgCb1.jpg)
 <ul>
 <li>Okno Powitania</li>
 <li>Strona Startowa: wpisanie loginu i zalogowanie się do swojego konta oraz rejestracja nowego użytkownika.</li>
