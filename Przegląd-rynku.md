@@ -1,0 +1,1 @@
+Przeglądając sklep google play nie spotkaliśmy żadnych podobnych produktów. Nasz Program jest w takim razie unikatowy i rozwojowy przez swoją innowacyjność.
