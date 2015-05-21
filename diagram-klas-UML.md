@@ -1,0 +1,1 @@
+narazie brak i czytam:)
